@@ -1,4 +1,4 @@
-import {View, Text, StyleSheet} from "react-native";
+import {View, Text, StyleSheet, Image} from "react-native";
 import {NativeStackScreenProps} from "@react-navigation/native-stack";
 import {RootStackParamList} from "@/app/index";
 import {detailedRecipes} from "@/app/detailed-recipes";
@@ -17,6 +17,7 @@ export default function RecipeScreen({route}:RecipeScreenProps)
                     return(
                         <View>
                             <Text>{recipe.title}</Text>
+                            <Image source={require(`${recipe.image}`)}></Image>
                             <Text>{recipe.ingredients}</Text>
                             <Text>{recipe.directions}</Text>
                         </View>

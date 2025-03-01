@@ -1,6 +1,6 @@
 export interface Recipe {
     title: string;
-    image: string;//will be a URL to the image
+    image: string;
     ingredients: string[];
     directions: string[];
 }
