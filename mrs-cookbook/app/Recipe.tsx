@@ -31,14 +31,13 @@ function RenderRecipe(detailedRecipe: Recipe)
     switch(detailedRecipe.title){
         case 'Deep Dish Pizza' :
             return(
-            <View>
-        <Text>{detailedRecipe.title}</Text>
+            <View style={styles.container}>
+        <Text style={styles.titlePretty}>{detailedRecipe.title}</Text>
             <Image style={styles.image} source={require('../assets/images/deep-dish-pizza.jpg')}></Image>
                 <Text style={styles.sectionHeader}>Ingredients</Text>
                 {detailedRecipe.ingredients.map(item => (
                     <Text key={item}>•{item}</Text>
                 ))}
-            )
                 <Text style={styles.sectionHeader}>Directions</Text>
                 {detailedRecipe.directions.map(item => (
                     <Text key={item}>•{item}</Text>
@@ -47,8 +46,8 @@ function RenderRecipe(detailedRecipe: Recipe)
             )
         case 'Mac and Cheese For One' :
             return(
-                <View>
-                    <Text>{detailedRecipe.title}</Text>
+                <View style={styles.container}>
+                    <Text style={styles.titlePretty}>{detailedRecipe.title}</Text>
                     <Image style={styles.image} source={require('../assets/images/mac-and-cheese.jpg')}></Image>
                     <Text style={styles.sectionHeader}>Ingredients</Text>
                     {detailedRecipe.ingredients.map(item => (
@@ -62,8 +61,8 @@ function RenderRecipe(detailedRecipe: Recipe)
             )
         case 'Pineapple Upside Down Cake' :
             return(
-                <View>
-                    <Text>{detailedRecipe.title}</Text>
+                <View style={styles.container}>
+                    <Text style={styles.titlePretty}>{detailedRecipe.title}</Text>
                     <Image style={styles.image} source={require('../assets/images/pineapple-upside-down-cake.jpg')}></Image>
                     <Text style={styles.sectionHeader}>Ingredients</Text>
                     {detailedRecipe.ingredients.map(item => (
@@ -82,6 +81,8 @@ const styles = StyleSheet.create({
     container: {
         flex: 1,
         padding: 50,
+        marginLeft: 1,
+        backgroundColor: '#ffd1f2'
     },
     item: {
         padding: 20,
@@ -94,6 +95,16 @@ const styles = StyleSheet.create({
     },
     sectionHeader:{
         textDecorationLine: "underline",
-        fontSize: 14
+        fontWeight: "bold",
+        fontSize: 16
+    },
+    textPretty:{
+        fontSize: 14,
+        fontWeight: "semibold"
+    },
+    titlePretty:{
+        fontSize: 18,
+        fontWeight: "bold",
+        textDecorationLine: "underline",
     }
 })

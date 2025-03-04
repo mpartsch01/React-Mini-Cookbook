@@ -11,7 +11,8 @@ export default function HomeScreen({navigation}: HomeScreenProps)
 
 
     return(
-        <ScrollView contentContainerStyle={styles.container}>
+        <ScrollView>
+            <View style={styles.container}>
             <Text style={styles.title}>Home</Text>
             <Text style={styles.message}>Michaela Richelle Sallese's Favorite Recipes</Text>
             <Image style={styles.image} source={require('../assets/images/deep-dish-pizza.jpg')} />
@@ -33,6 +34,7 @@ export default function HomeScreen({navigation}: HomeScreenProps)
                 onPress={ () => onPressRecipe("Pineapple Upside Down Cake")}
                 color={"#e0be12"}
             />
+            </View>
         </ScrollView>
     )
 }
